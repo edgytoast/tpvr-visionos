@@ -167,3 +167,7 @@ More detail on the design, the test hooks and what has been verified is in
 
 Twilight Princess is Nintendo's. This project isn't affiliated with or endorsed by Nintendo. None of
 the game's files are in the app or the repository, which has only screenshots of it.
+
+## Support
+
+This port brings The Legend of Zelda: Twilight Princess to Apple Vision Pro. It's listed on the [AVP Ports Index](https://github.com/edgytoast/avp-ports-index), which tracks every port we can find and runs a safety check on each one. If this guide got you playing, you can [buy me a coffee](https://buymeacoffee.com/adminpz) to help keep it running.
